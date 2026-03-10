@@ -1,0 +1,33 @@
+{
+	"name": "@10analytics/web",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "next dev",
+		"build": "next build",
+		"typecheck": "tsc --noEmit",
+		"test": "vitest run"
+	},
+	"dependencies": {
+		"@10analytics/core": "file:../../packages/core",
+		"@ai-sdk/openai": "*",
+		"@ai-sdk/react": "*",
+		"ai": "*",
+		"next": "*",
+		"react": "*",
+		"react-dom": "*",
+		"zod": "*"
+	},
+	"devDependencies": {
+		"@testing-library/jest-dom": "*",
+		"@testing-library/react": "*",
+		"@types/react": "*",
+		"@types/react-dom": "*",
+		"jsdom": "*",
+		"vitest": "*"
+	},
+	"engines": {
+		"node": ">=20.0.0"
+	}
+}

@@ -1,0 +1,11 @@
+DESCRIPTION >
+   Revenue trend by month.
+
+NODE revenue_trend
+SQL >
+   SELECT
+      month,
+      sum(revenue) AS revenue
+   FROM demo_business
+   GROUP BY month
+   ORDER BY month

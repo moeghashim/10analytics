@@ -1,0 +1,26 @@
+{
+	"name": "@10analytics/cli",
+	"version": "0.1.0",
+	"description": "CLI for 10analytics operator workflows",
+	"license": "MIT",
+	"type": "module",
+	"bin": {
+		"analytics": "./dist/index.js"
+	},
+	"files": [
+		"dist/**/*",
+		"README.md"
+	],
+	"scripts": {
+		"clean": "rm -rf dist",
+		"build": "tsc -p tsconfig.build.json",
+		"typecheck": "tsc -p tsconfig.build.json --noEmit",
+		"test": "node --import tsx --test test/**/*.test.ts"
+	},
+	"dependencies": {
+		"@10analytics/core": "file:../core"
+	},
+	"engines": {
+		"node": ">=20.0.0"
+	}
+}

@@ -1,0 +1,13 @@
+DESCRIPTION >
+   Month-over-month revenue and orders.
+
+NODE period_comparison
+SQL >
+   SELECT
+      month,
+      sum(revenue) AS revenue,
+      sum(orders) AS orders
+   FROM demo_business
+   GROUP BY month
+   ORDER BY month DESC
+   LIMIT 2

@@ -1,0 +1,16 @@
+DESCRIPTION >
+   KPI overview for the latest reporting period.
+
+NODE latest_month
+SQL >
+   SELECT
+      month,
+      sum(revenue) AS revenue,
+      sum(orders) AS orders,
+      sum(customers) AS customers,
+      sum(refunds) AS refunds,
+      sum(ad_spend) AS ad_spend
+   FROM demo_business
+   GROUP BY month
+   ORDER BY month DESC
+   LIMIT 1

@@ -1,0 +1,13 @@
+DESCRIPTION >
+   Demo business metrics for local development, evals, and curated analytics flows.
+
+SCHEMA >
+   `date` Date,
+   `month` String,
+   `segment` String,
+   `channel` String,
+   `revenue` Float64,
+   `orders` UInt32,
+   `customers` UInt32,
+   `refunds` Float64,
+   `ad_spend` Float64
